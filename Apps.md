@@ -8,5 +8,9 @@
 * `fortnite` - Ключ картинки `лого игры`
 * `battlepass` - Ключ картинки `боевой пропуск`
 
+## RAGE Multiplayer
+`378293683256164352` - ID лаунчера RAGE Multiplayer
+* Картинки есть но их ID не найдено
+
 ## Sea of Thieves
 `535371564850479134` - ID игры Sea of Thieves
