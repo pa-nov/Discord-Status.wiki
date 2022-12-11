@@ -65,3 +65,5 @@
 ![](https://user-images.githubusercontent.com/93487621/206900372-53be1e8d-cdad-4f8b-8429-d6cad59560dc.png)
 
 Если вы с кем либо укажите одинаковый `ID Приложения` и `ID Группы` то Discord будет считать что вы играете в одной группе и будет отображать это в приглашении
+
+![](https://user-images.githubusercontent.com/93487621/206902691-d0428a14-c9d8-4ccd-984a-8160ca183f8c.png)
