@@ -1,1 +1,4 @@
-Welcome to the Discord-Status wiki!
+# Руководство по Discord Status
+
+* [Использование]()
+* [ID официальных приложений]()
