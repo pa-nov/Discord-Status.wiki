@@ -10,7 +10,7 @@
 
 ## RAGE Multiplayer
 `378293683256164352` - ID лаунчера RAGE Multiplayer
-* Картинки есть но их ID не найдено
+* `default` - Ключ картинки `лого лаунчера `
 
 ## Sea of Thieves
 `535371564850479134` - ID игры Sea of Thieves
