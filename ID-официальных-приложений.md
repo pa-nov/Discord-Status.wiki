@@ -6,12 +6,15 @@
 
 ## Fortnite
 `432980957394370572` - ID игры Fortnite
+* С изображениями
 
 ## Geometry Dash
 `668228366893056001` - ID игры Geometry Dash
+* С изображениями
 
 ## RAGE Multiplayer
 `378293683256164352` - ID лаунчера RAGE Multiplayer
+* С изображениями
 
 ## Roblox
 `363445589247131668` - ID игры Roblox
