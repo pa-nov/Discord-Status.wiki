@@ -9,8 +9,8 @@
 * С изображениями
 
 ## Geometry Dash
-`668228366893056001` - ID игры Geometry Dash
-* С изображениями
+`356942674672091136` - ID игры Geometry Dash
+`668228366893056001` - ID какого-то мода для Geometry Dash с изображениями
 
 ## RAGE Multiplayer
 `378293683256164352` - ID лаунчера RAGE Multiplayer
