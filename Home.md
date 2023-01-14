@@ -1,6 +1,4 @@
-# Discord Status
-Программа для создания пользовательского статуса активности в Discord
-
+# Руководство по Discord Status
 ![](https://user-images.githubusercontent.com/93487621/208197028-e56cbc07-a4ad-462e-8b0e-a7d9a520d23f.png)
 
 ***
