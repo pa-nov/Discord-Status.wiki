@@ -25,5 +25,8 @@
 ## Sea of Thieves
 `535371564850479134` - ID игры Sea of Thieves
 
+## Terraria
+`356943499456937984` - ID игры Terraria
+
 ## VALORANT
 `700136079562375258` - ID игры VALORANT
